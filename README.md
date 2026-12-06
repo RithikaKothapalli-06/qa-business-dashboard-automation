@@ -98,3 +98,13 @@ This project was developed as part of professional AI engineering work.
 The repository documents the system's purpose, architecture, engineering approach and technical considerations. It does not contain proprietary source code, internal pipeline configurations, customer information or company test data.
 
 Implementation details are intentionally limited to information that can be shared publicly.
+
+
+## Key Achievements
+
+- Successfully integrated Azure OpenAI into Azure DevOps CI/CD pipelines for AI-assisted QA reporting.
+- Connected Allure test reporting with a workflow for generating business-readable QA dashboards.
+- Applied LLM capabilities to software quality engineering, extending their use beyond conventional chat-based applications.
+- Worked on bridging the communication gap between technical testing teams and non-technical stakeholders.
+- Gained practical experience in integrating generative AI into an existing enterprise software delivery workflow.
+
